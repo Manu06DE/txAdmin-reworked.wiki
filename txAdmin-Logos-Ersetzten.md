@@ -1,4 +1,10 @@
-Wenn du die txAdmin Logos durch deine eigenen ersetzten möchtest,  mache folgendes:
+### INFO
+
+_**Bitte fertige bevor du Inhalte veränderst eine `Sicherheits-Kopie` an, um bei Fehlern den alten Stand herzustellen**_
+
+
+### Anleitung
+Wenn du die txAdmin Logos durch deine eigenen ersetzten möchtest, mache folgendes:
 
 **Linux-System**
 1. Gehe in den Dateipfad: deinserver/alpine/opt/cfx-server/citizen/system_resources/monitor/web/public/img
