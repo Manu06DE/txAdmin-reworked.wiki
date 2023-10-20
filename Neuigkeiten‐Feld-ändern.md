@@ -2,8 +2,9 @@
 _**Damit alles reibungslos funktioniert ist es empfehlenswert, wenn man bestimmte Vorkenntnisse im Bereich HTML hat**_
 
 **_Bitte fertige bevor du Inhalte veränderst eine `Sicherheits-Kopie` an, um bei Fehlern den alten Stand herzustellen_**
-<hr>
 
+
+### Anleitung
 Hier findest du die Anleitung wie du den Text im Neuigkeiten Feld im Dashboard ändern kannst.
 
 **Linux-System**
